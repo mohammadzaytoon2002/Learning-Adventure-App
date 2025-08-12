@@ -1,0 +1,77 @@
+name: learning_adventure
+description: A vibrant educational app for children with interactive animations
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  get: ^4.6.6
+  
+  # Storage Solutions
+  sqflite: ^2.3.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+  
+  # Animations
+  flutter_animate: ^4.5.0
+  lottie: ^3.0.0
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_staggered_animations: ^1.1.1
+  flutter_svg: ^2.0.9
+  
+  # Audio
+  audioplayers: ^6.0.0
+  
+  # Utils
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    # Character SVGs
+    - assets/images/characters/
+    - assets/images/modules/
+    - assets/images/shapes/
+    - assets/images/
+    - assets/animations/
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#FFF8E7"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+
+flutter_native_splash:
+  color: "#FFF8E7"
+  image: "assets/images/splash_icon.png"
+  color_dark: "#1A202C"
+  image_dark: "assets/images/splash_icon.png"
+  android_12:
+    image: "assets/images/splash_icon.png"
+    icon_background_color: "#FFF8E7"
+    image_dark: "assets/images/splash_icon.png"
+    icon_background_color_dark: "#1A202C"

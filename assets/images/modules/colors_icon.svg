@@ -1,0 +1,29 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="45" fill="#FFE66D" stroke="#D69E2E" stroke-width="2"/>
+  
+  <!-- Paint palette -->
+  <ellipse cx="50" cy="55" rx="25" ry="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  
+  <!-- Palette hole -->
+  <ellipse cx="60" cy="50" rx="6" ry="5" fill="#FFE66D"/>
+  
+  <!-- Paint colors -->
+  <circle cx="35" cy="45" r="4" fill="#FF6B6B"/>
+  <circle cx="45" cy="40" r="4" fill="#4299E1"/>
+  <circle cx="35" cy="60" r="4" fill="#48BB78"/>
+  <circle cx="55" cy="65" r="4" fill="#9F7AEA"/>
+  <circle cx="65" cy="40" r="4" fill="#F6AD55"/>
+  
+  <!-- Paint brush -->
+  <rect x="65" y="25" width="3" height="25" fill="#D69844" transform="rotate(25 66.5 37.5)"/>
+  <ellipse cx="75" cy="20" rx="3" ry="6" fill="#4A5568" transform="rotate(25 75 20)"/>
+  
+  <!-- Rainbow arc -->
+  <path d="M 20 25 Q 50 15 80 25" stroke="#FF6B6B" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 22 28 Q 50 18 78 28" stroke="#F6AD55" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 24 31 Q 50 21 76 31" stroke="#FFE66D" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 26 34 Q 50 24 74 34" stroke="#48BB78" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 28 37 Q 50 27 72 37" stroke="#4299E1" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 30 40 Q 50 30 70 40" stroke="#9F7AEA" stroke-width="2" fill="none" opacity="0.7"/>
+</svg>

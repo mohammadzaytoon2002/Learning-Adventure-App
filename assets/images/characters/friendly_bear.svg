@@ -1,0 +1,46 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bear body -->
+  <circle cx="100" cy="120" r="60" fill="#F6AD55" stroke="#E2A86B" stroke-width="2"/>
+  
+  <!-- Bear head -->
+  <circle cx="100" cy="70" r="45" fill="#F6AD55" stroke="#E2A86B" stroke-width="2"/>
+  
+  <!-- Ears -->
+  <circle cx="75" cy="35" r="18" fill="#E2A86B" stroke="#D69844" stroke-width="1"/>
+  <circle cx="125" cy="35" r="18" fill="#E2A86B" stroke="#D69844" stroke-width="1"/>
+  <circle cx="75" cy="35" r="12" fill="#D69844"/>
+  <circle cx="125" cy="35" r="12" fill="#D69844"/>
+  
+  <!-- Eyes -->
+  <circle cx="88" cy="65" r="8" fill="#2D3748"/>
+  <circle cx="112" cy="65" r="8" fill="#2D3748"/>
+  
+  <!-- Eye highlights -->
+  <circle cx="90" cy="62" r="3" fill="white"/>
+  <circle cx="114" cy="62" r="3" fill="white"/>
+  
+  <!-- Nose -->
+  <ellipse cx="100" cy="78" rx="6" ry="4" fill="#2D3748"/>
+  
+  <!-- Mouth -->
+  <path d="M 90 88 Q 100 96 110 88" stroke="#2D3748" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Arms -->
+  <ellipse cx="60" cy="110" rx="15" ry="35" fill="#F6AD55" stroke="#E2A86B" stroke-width="2"/>
+  <ellipse cx="140" cy="110" rx="15" ry="35" fill="#F6AD55" stroke="#E2A86B" stroke-width="2"/>
+  
+  <!-- Paws -->
+  <circle cx="60" cy="135" r="12" fill="#E2A86B" stroke="#D69844" stroke-width="1"/>
+  <circle cx="140" cy="135" r="12" fill="#E2A86B" stroke="#D69844" stroke-width="1"/>
+  
+  <!-- Legs -->
+  <ellipse cx="80" cy="160" rx="12" ry="25" fill="#F6AD55" stroke="#E2A86B" stroke-width="2"/>
+  <ellipse cx="120" cy="160" rx="12" ry="25" fill="#F6AD55" stroke="#E2A86B" stroke-width="2"/>
+  
+  <!-- Feet -->
+  <ellipse cx="80" cy="175" rx="15" ry="10" fill="#E2A86B" stroke="#D69844" stroke-width="1"/>
+  <ellipse cx="120" cy="175" rx="15" ry="10" fill="#E2A86B" stroke="#D69844" stroke-width="1"/>
+  
+  <!-- Cute belly -->
+  <ellipse cx="100" cy="125" rx="25" ry="20" fill="#FFE5CC" opacity="0.8"/>
+</svg>

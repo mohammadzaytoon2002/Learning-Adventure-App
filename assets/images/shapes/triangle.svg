@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main triangle -->
+  <polygon points="100,30 40,160 160,160" fill="#45B7D1" stroke="#2B6CB0" stroke-width="4" stroke-linejoin="round"/>
+  
+  <!-- Inner highlight -->
+  <polygon points="100,60 75,110 125,110" fill="#E6F7FF" opacity="0.6"/>
+  
+  <!-- Center dot -->
+  <circle cx="100" cy="120" r="5" fill="#FFFFFF" opacity="0.8"/>
+  
+  <!-- Shadow -->
+  <ellipse cx="100" cy="180" rx="60" ry="8" fill="#000000" opacity="0.1"/>
+  
+  <!-- Cute face -->
+  <circle cx="85" cy="100" r="8" fill="#2D3748"/>
+  <circle cx="115" cy="100" r="8" fill="#2D3748"/>
+  <circle cx="88" cy="97" r="3" fill="#FFFFFF"/>
+  <circle cx="118" cy="97" r="3" fill="#FFFFFF"/>
+  <path d="M 85 125 Q 100 135 115 125" stroke="#2D3748" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

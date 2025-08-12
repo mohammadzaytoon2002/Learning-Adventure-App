@@ -1,0 +1,66 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="starGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFE66D"/>
+      <stop offset="70%" style="stop-color:#F6AD55"/>
+      <stop offset="100%" style="stop-color:#ED8936"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Main star with glow -->
+  <polygon points="150,20 165,80 225,80 180,115 195,175 150,140 105,175 120,115 75,80 135,80" 
+           fill="url(#starGradient)" 
+           stroke="#ED8936" 
+           stroke-width="3" 
+           filter="url(#glow)"/>
+  
+  <!-- Inner star highlight -->
+  <polygon points="150,40 158,75 193,75 165,95 173,130 150,110 127,130 135,95 107,75 142,75" 
+           fill="#FFFFFF" 
+           opacity="0.6"/>
+  
+  <!-- Character elements around the star -->
+  <!-- Bear -->
+  <circle cx="80" cy="100" r="18" fill="#F6AD55" opacity="0.8"/>
+  <circle cx="75" cy="95" r="4" fill="#2D3748"/>
+  <circle cx="85" cy="95" r="4" fill="#2D3748"/>
+  <ellipse cx="80" cy="105" rx="3" ry="2" fill="#2D3748"/>
+  
+  <!-- Cat -->
+  <circle cx="220" cy="120" r="16" fill="#9F7AEA" opacity="0.8"/>
+  <polygon points="210,108 215,100 220,108" fill="#805AD5" opacity="0.8"/>
+  <polygon points="220,108 225,100 230,108" fill="#805AD5" opacity="0.8"/>
+  <circle cx="215" cy="118" r="3" fill="#2D3748"/>
+  <circle cx="225" cy="118" r="3" fill="#2D3748"/>
+  
+  <!-- Rabbit -->
+  <circle cx="100" cy="220" r="15" fill="#48BB78" opacity="0.8"/>
+  <ellipse cx="95" cy="205" rx="3" ry="8" fill="#38A169" opacity="0.8"/>
+  <ellipse cx="105" cy="205" rx="3" ry="8" fill="#38A169" opacity="0.8"/>
+  <circle cx="97" cy="218" r="3" fill="#2D3748"/>
+  <circle cx="103" cy="218" r="3" fill="#2D3748"/>
+  
+  <!-- Floating educational symbols -->
+  <text x="60" y="180" font-family="Arial, sans-serif" font-size="20" fill="#FF6B6B" opacity="0.7">أ</text>
+  <text x="240" y="80" font-family="Arial, sans-serif" font-size="18" fill="#4299E1" opacity="0.7">1</text>
+  <text x="200" y="220" font-family="Arial, sans-serif" font-size="16" fill="#48BB78" opacity="0.7">ب</text>
+  <text x="50" y="60" font-family="Arial, sans-serif" font-size="22" fill="#9F7AEA" opacity="0.7">2</text>
+  
+  <!-- Decorative elements -->
+  <circle cx="250" cy="180" r="4" fill="#FFE66D" opacity="0.6"/>
+  <circle cx="50" cy="150" r="3" fill="#F687B3" opacity="0.5"/>
+  <circle cx="180" cy="50" r="5" fill="#4ECDC4" opacity="0.7"/>
+  <circle cx="120" cy="280" r="3" fill="#FF6B6B" opacity="0.6"/>
+  
+  <!-- Sparkle effects -->
+  <polygon points="270,60 272,65 277,65 273,68 274,73 270,70 266,73 267,68 263,65 268,65" fill="#FFFFFF" opacity="0.8"/>
+  <polygon points="30,120 32,125 37,125 33,128 34,133 30,130 26,133 27,128 23,125 28,125" fill="#FFFFFF" opacity="0.6"/>
+  <polygon points="250,250 252,255 257,255 253,258 254,263 250,260 246,263 247,258 243,255 248,255" fill="#FFFFFF" opacity="0.7"/>
+</svg>

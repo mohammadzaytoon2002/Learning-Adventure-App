@@ -1,0 +1,52 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Rabbit body -->
+  <ellipse cx="100" cy="140" rx="50" ry="45" fill="#48BB78" stroke="#38A169" stroke-width="2"/>
+  
+  <!-- Rabbit head -->
+  <circle cx="100" cy="80" r="35" fill="#48BB78" stroke="#38A169" stroke-width="2"/>
+  
+  <!-- Long ears -->
+  <ellipse cx="85" cy="35" rx="8" ry="25" fill="#38A169" stroke="#2F855A" stroke-width="1"/>
+  <ellipse cx="115" cy="35" rx="8" ry="25" fill="#38A169" stroke="#2F855A" stroke-width="1"/>
+  
+  <!-- Inner ears -->
+  <ellipse cx="85" cy="35" rx="4" ry="15" fill="#F687B3"/>
+  <ellipse cx="115" cy="35" rx="4" ry="15" fill="#F687B3"/>
+  
+  <!-- Eyes -->
+  <circle cx="92" cy="75" r="8" fill="#2D3748"/>
+  <circle cx="108" cy="75" r="8" fill="#2D3748"/>
+  
+  <!-- Eye highlights -->
+  <circle cx="94" cy="72" r="3" fill="white"/>
+  <circle cx="110" cy="72" r="3" fill="white"/>
+  
+  <!-- Nose -->
+  <ellipse cx="100" cy="85" rx="3" ry="5" fill="#E53E3E"/>
+  
+  <!-- Mouth -->
+  <path d="M 100 90 L 95 95 M 100 90 L 105 95" stroke="#2D3748" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Arms -->
+  <ellipse cx="70" cy="125" rx="12" ry="25" fill="#48BB78" stroke="#38A169" stroke-width="1"/>
+  <ellipse cx="130" cy="125" rx="12" ry="25" fill="#48BB78" stroke="#38A169" stroke-width="1"/>
+  
+  <!-- Paws -->
+  <circle cx="70" cy="145" r="10" fill="#38A169"/>
+  <circle cx="130" cy="145" r="10" fill="#38A169"/>
+  
+  <!-- Legs -->
+  <ellipse cx="88" cy="170" rx="10" ry="20" fill="#48BB78" stroke="#38A169" stroke-width="1"/>
+  <ellipse cx="112" cy="170" rx="10" ry="20" fill="#48BB78" stroke="#38A169" stroke-width="1"/>
+  
+  <!-- Big feet -->
+  <ellipse cx="88" cy="185" rx="18" ry="8" fill="#38A169"/>
+  <ellipse cx="112" cy="185" rx="18" ry="8" fill="#38A169"/>
+  
+  <!-- Cotton tail -->
+  <circle cx="100" cy="180" r="8" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <!-- Cheek blushes -->
+  <circle cx="75" cy="82" r="5" fill="#F687B3" opacity="0.6"/>
+  <circle cx="125" cy="82" r="5" fill="#F687B3" opacity="0.6"/>
+</svg>
